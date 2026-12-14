@@ -7,7 +7,7 @@
   const ENT = { "&lt;": "<", "&gt;": ">", "&amp;": "&", "&quot;": '"', "&#x27;": "'" };
   const plain = (h) => String(h ?? "").replace(/<[^>]+>/g, " ").replace(/&(lt|gt|amp|quot|#x27);/g, (m) => ENT[m]);
   // A code typed any way: "W03B09-S-Cloze-05", "w3b9 s cloze 5", "V07-K-03", "v7k3" → "w3b9scloze5", "v7k3"
-  const compact = (s) => norm(s).replace(/\b0+(\d)/g, "$1").replace(/ /g, "");
+  const compact = (s) => norm(s).replace(/ /g, "").replace(/(\D|^)0+(?=\d)/g, "$1");
 
   function createIndex(data) {
     const rows = data.cards.map((c) => ({
