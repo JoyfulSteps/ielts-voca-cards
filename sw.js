@@ -1,5 +1,5 @@
-// Offline support. f49379c7d2 is filled in by build_site.py, so each build refreshes the cached files.
-const BUILD = "f49379c7d2";
+// Offline support. 0398137095 is filled in by build_site.py, so each build refreshes the cached files.
+const BUILD = "0398137095";
 const APP_CACHE = "vocacards-app-" + BUILD;
 const APP_FILES = ["./", "index.html", "app.css", "app.js", "search.js", "data.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
